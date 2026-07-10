@@ -1,0 +1,51 @@
+created_at,name,email,mobile,company,location,notes,campaign
+2026-05-13 14:20:48,Amit Sharma,amit.sharma@example.com / amit.work@gmail.com,+91 98765 11111,"GrowEasy Solutions","Bangalore, Karnataka",First-time contact,Eden Park - May Launch
+2026-05-13 14:25:30,Sarah Johnson,sarah.johnson@example.com,+91 98765 43211,"Tech Solutions","Kochi, Kerala","Wants site visit, call back after 6pm",Meridian Tower Q2
+2026-05-13 14:30:15,Rajesh Patel,rajesh.patel@example.com,+919876543212,"Startup Inc","Delhi, Delhi",Not interested in our services,Sarjapur Plots Q2
+2026-05-13 14:35:22,Priya Singh,priya.singh@example.com,+919876543213,"Enterprise Corp","Hyderabad, Telangana","Deal closed, onboarding in progress",Varah Swamy Phase 1
+2026-05-13 14:40:00,Vikram Malhotra,vikram.m@example.com,+919876512345,"Logistics Co","Pune, Maharashtra",Interested in commercial plots,eden_park
+2026-05-13 14:45:00,Ananya Iyer,ananya.iyer@example.com,+919876554321,"Iyer Consultancy","Chennai, Tamil Nadu",Requested catalog,meridian_tower
+2026-05-13 14:50:00,Rohan Kapoor,rohan.k@example.com,+919876598765,"Rohan Realtors","Mumbai, Maharashtra",Do not call,sarjapur_plots
+2026-05-13 14:55:00,Siddharth Sen,siddharth.sen@example.com,+919876578901,"Sen Enterprises","Kolkata, West Bengal",Busy try next week,varah_swamy
+2026-05-13 15:00:00,Kriti Deshmukh,kriti.d@example.com,+919876534567,"Kriti Designs","Nagpur, Maharashtra",Interested,leads_on_demand
+2026-05-13 15:05:00,Abhishek Nair,abhishek.n@example.com,+919876567890,"Nair Logistics","Kochi, Kerala",Call back,eden_park
+2026-05-13 15:10:00,Ritu Sharma,ritu.sharma@example.com,+919876545678,"Sharma Retail","Gurgaon, Haryana",Follow up tomorrow,meridian_tower
+2026-05-13 15:15:00,Manish Gupta,manish.g@example.com,+919876523456,"Gupta Steels","Noida, Uttar Pradesh",Not interested,sarjapur_plots
+2026-05-13 15:20:00,Preeti Verma,preeti.v@example.com,+919876587654,"Verma Textiles","Jaipur, Rajasthan",Wrong number,varah_swamy
+2026-05-13 15:25:00,Suresh Kumar,suresh.k@example.com,+919876591234,"Kumar Traders","Chennai, Tamil Nadu",Closed won,leads_on_demand
+2026-05-13 15:30:00,Aditi Rao,aditi.rao@example.com,+919876565432,"Rao Tech","Hyderabad, Telangana",Busy,eden_park
+2026-05-13 15:35:00,Rahul Verma,rahul.v@example.com,+919876532109,"Verma Associates","Mumbai, Maharashtra",Site visit scheduled,meridian_tower
+2026-05-13 15:40:00,Neha Gupta,neha.g@example.com,+919876576543,"Gupta Corp","Delhi, Delhi",Interested,sarjapur_plots
+2026-05-13 15:45:00,Sanjay Dutt,sanjay.d@example.com,+919876543219,"Dutt Industries","Pune, Maharashtra",Call back after 5pm,varah_swamy
+2026-05-13 15:50:00,Pooja Hegde,pooja.h@example.com,+919876589012,"Hegde Tech","Bangalore, Karnataka",Not interested,leads_on_demand
+2026-05-13 15:55:00,Vijay Deverakonda,vijay.d@example.com,+919876512098,"Vijay Films","Hyderabad, Telangana",Site visit requested,eden_park
+2026-05-13 16:00:00,Samantha Ruth,samantha.r@example.com,+919876578945,"Samantha Designs","Chennai, Tamil Nadu",Wants brochure,meridian_tower
+2026-05-13 16:05:00,Allu Arjun,allu.a@example.com,+919876534987,"Allu Studios","Hyderabad, Telangana",Onboarding,sarjapur_plots
+2026-05-13 16:10:00,Rashmika Mandanna,rashmika.m@example.com,+919876587341,"Rashmika Tech","Bangalore, Karnataka",Follow up next week,varah_swamy
+2026-05-13 16:15:00,Yash Gowda,yash.g@example.com,+919876591032,"KGF Minerals","Bangalore, Karnataka",Interested in booking,leads_on_demand
+2026-05-13 16:20:00,Mahesh Babu,mahesh.b@example.com,+919876565012,"Babu Productions","Hyderabad, Telangana",Call tomorrow morning,eden_park
+2026-05-13 16:25:00,Ram Charan,ram.c@example.com,+919876532091,"Charan Farms","Vijayawada, Andhra Pradesh",Not reachable,meridian_tower
+2026-05-13 16:30:00,NTR Jr,ntr.jr@example.com,+919876576023,"NTR Arts","Hyderabad, Telangana",Not interested,sarjapur_plots
+2026-05-13 16:35:00,Prabhas Raju,prabhas.r@example.com,+919876543087,"Baahubali Corp","Hyderabad, Telangana",Wants site visit,varah_swamy
+2026-05-13 16:40:00,Kamal Haasan,kamal.h@example.com,+919876589076,"Haasan Films","Chennai, Tamil Nadu",Interested,leads_on_demand
+2026-05-13 16:45:00,Rajinikanth,rajini.k@example.com,+919876512034,"Superstar Corp","Chennai, Tamil Nadu",Deal closed,eden_park
+2026-05-13 16:50:00,Ajith Kumar,ajith.k@example.com,+919876578012,"Ajith Racing","Chennai, Tamil Nadu",Wants brochure,meridian_tower
+2026-05-13 16:55:00,Suriya Sivakumar,suriya.s@example.com,+919876534076,"Suriya Exports","Chennai, Tamil Nadu",Busy call back,sarjapur_plots
+2026-05-13 17:00:00,Karthi Sivakumar,karthi.s@example.com,+919876587043,"Karthi Farms","Chennai, Tamil Nadu",Follow up,varah_swamy
+2026-05-13 17:05:00,Dhanush K,dhanush.k@example.com,+919876591012,"Wunderbar Films","Chennai, Tamil Nadu",Interested,leads_on_demand
+2026-05-13 17:10:00,Vijay Sethupathi,vijay.s@example.com,+919876565098,"Vijay Tech","Chennai, Tamil Nadu",Call tomorrow,eden_park
+2026-05-13 17:15:00,Vikram Kennedy,vikram.k@example.com,+919876532012,"Vikram Corp","Chennai, Tamil Nadu",Not reachable,meridian_tower
+2026-05-13 17:20:00,Sivakarthikeyan,siva.k@example.com,+919876576087,"Siva Productions","Chennai, Tamil Nadu",Not interested,sarjapur_plots
+2026-05-13 17:25:00,Silambarasan TR,simbu.tr@example.com,+919876543012,"STR Tech","Chennai, Tamil Nadu",Wants site visit,varah_swamy
+2026-05-13 17:30:00,Mammootty,mammootty@example.com,+919876589023,"Mammootty Films","Kochi, Kerala",Wants brochure,leads_on_demand
+2026-05-13 17:35:00,Mohanlal,mohanlal@example.com,+919876512087,"Mohanlal Studios","Kochi, Kerala",Closed won,eden_park
+2026-05-13 17:40:00,Prithviraj,prithviraj@example.com,+919876578076,"Prithvi Productions","Kochi, Kerala",Busy call later,meridian_tower
+2026-05-13 17:45:00,Fahadh Faasil,fahadh.f@example.com,+919876534012,"Fahadh Tech","Kochi, Kerala",Follow up,sarjapur_plots
+2026-05-13 17:50:00,Dulquer Salmaan,dulquer.s@example.com,+919876587098,"Dulquer Corp","Kochi, Kerala",Interested,varah_swamy
+2026-05-13 17:55:00,Nivin Pauly,nivin.p@example.com,+919876591087,"Pauly Tech","Kochi, Kerala",Call back after 6pm,leads_on_demand
+2026-05-13 18:00:00,Tovino Thomas,tovino.t@example.com,+919876565034,"Tovino Films","Kochi, Kerala",Not reachable,eden_park
+2026-05-13 18:05:00,Asif Ali,asif.ali@example.com,+919876532056,"Asif Associates","Kochi, Kerala",Not interested,meridian_tower
+2026-05-13 18:10:00,Unni Mukundan,unni.m@example.com,+919876576098,"Unni Steels","Kochi, Kerala",Wants site visit,sarjapur_plots
+2026-05-13 18:15:00,Joju George,joju.g@example.com,+919876543056,"Joju Tech","Kochi, Kerala",Wants brochure,varah_swamy
+2026-05-13 18:20:00,Kunchacko Boban,kunchacko.b@example.com,+919876589012,"Boban Trading","Kochi, Kerala",Follow up next week,leads_on_demand
+2026-05-13 18:25:00,Shane Nigam,shane.n@example.com,+919876512067,"Shane Tech","Kochi, Kerala",Wants to visit property,eden_park

@@ -1,0 +1,6 @@
+created_at,name,email,mobile,company,location,notes,campaign
+2026-05-13 14:20:48,Amit Sharma,amit.sharma@example.com / amit.work@gmail.com,+91 98765 11111 / +91 98765 22222,GrowEasy,"Bangalore, Karnataka",First-time contact,Eden Park - May Launch
+,Invalid Record Without Contact Info,,,Delhi,,,"Sarjapur Plots Q2"
+25/12/2026 14:30,Rajesh Patel,rajesh.patel@example.com,+919876543212,Startup Inc,"Kochi, Kerala","Wants site visit this weekend
+Please call back after 6 PM",Meridian Tower Q2
+2026-05-13 14:35:22,Priya Singh,priya.singh@example.com,+919876543213,Enterprise Corp,"Hyderabad, Telangana","Not interested, wrong number",Varah Swamy Phase 1
