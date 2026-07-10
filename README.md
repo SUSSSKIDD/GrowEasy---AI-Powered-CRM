@@ -277,8 +277,8 @@ The AI returns a strict JSON structure:
 ```mermaid
 erDiagram
     JOB_METADATA {
-        string PK "JOB-jobId (Hash Key)"
-        string SK "METADATA (Range Key)"
+        string partition_key "JOB-jobId (Hash Key)"
+        string sort_key "METADATA (Range Key)"
         string status "uploading | queued | mapping | done | failed"
         string filename
         number totalRows
@@ -289,8 +289,8 @@ erDiagram
     }
 
     BATCH_RECORD {
-        string PK "JOB-jobId (Hash Key)"
-        string SK "BATCH-n (Range Key)"
+        string partition_key "JOB-jobId (Hash Key)"
+        string sort_key "BATCH-n (Range Key)"
         string status "COMPLETED | FAILED"
         number importedCount
         number skippedCount
